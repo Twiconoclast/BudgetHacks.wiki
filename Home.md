@@ -6,4 +6,4 @@ Welcome to the BudgetHacks wiki!
 
 [Technologies and Technical Challenges](https://github.com/Twiconoclast/BudgetHacks/wiki/Group-Members-and-Work-Breakdown)
 
-Group Members and Work Breakdown
+[Group Members and Work Breakdown](https://github.com/Twiconoclast/BudgetHacks/wiki/Technologies-and-Technical-Challenges)
