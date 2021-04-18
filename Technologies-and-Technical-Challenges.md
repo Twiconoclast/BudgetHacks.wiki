@@ -47,6 +47,6 @@
   * Able to save the data and renewing it each month and show it in charts.
   * Renew the points for the new month.
 * Human Error
-  * Usage of wrong variables.
+  * Usage of wrong variables and typos.
 * Phone compatibility
 
