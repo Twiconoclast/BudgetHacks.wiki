@@ -1,7 +1,7 @@
 # Technologies and Technical Challenges
 
-# Technologies
-## Front-End
+## Technologies
+### Front-End
 * React/Redux
   * Javascript library for building user interfaces.
   * Design simple views for each state in your app. React will efficiently update and render the right component when your data changes.
@@ -10,14 +10,14 @@
 * Chart.js
   * Efficient way to add charts and graphs to your website.
 
-## Back-End
+### Back-End
 * Mongo DB
   * Non-relational database.
 * Node.js
   * A platform built on Chrome's Javascript runtime for easily coding fast and scalable network applications. 
   * Node.js uses an event-driven, non-blocking I/O model that makes it lightweight and efficient, perfect for data-intensive real-time applications that run across distributed devices.
 
-## Dependencies
+### Dependencies
 * Express.js
   * Web framework that lets you structure a web application to handle multiple HTTP requests at a specific URL. 
 * Mongoose
@@ -37,7 +37,7 @@
 * Validator
   * Validates the user's inputs and sanitizes strings.
 
-# Technical Challenges
+## Technical Challenges
 * Chart.js
   * Implementing library into our app.
   * Compatibility of our data with Chart.js.
