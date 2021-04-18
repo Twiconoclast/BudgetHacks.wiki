@@ -1,5 +1,3 @@
-## BudgetHacks
-
 BudgetHacks is an app that allows users to track transactions and create a budget while earning rewards for meeting their goals.
 
 ### Background and Overview
