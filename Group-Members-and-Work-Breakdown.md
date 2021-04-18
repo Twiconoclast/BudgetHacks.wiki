@@ -18,9 +18,9 @@
 ### Charts (1 Day, 4/22/2021)
 * Users will be able to make graphs of their spending over different periods of time
 * Will graph spending vs budget and previous time period
-* * Backend: ?
-* * Frontend: Charts index page, create page, edit page, dropdown view, delete button, Maya, Raymond, Adrian, Carrie
+  * Backend: ?
+  * Frontend: Charts index page, create page, edit page, dropdown view, delete button, Maya, Raymond, Adrian, Carrie
 ### Goals/ Rewards and Production README(1 Day, 4/23/2021)
 * System will check goals vs progress and award points, if enough points, a prize will be allotted 
-* * Backend: Goals schema, Rewards schema, routes, validations - Adrian, Carrie
-* * Frontend: Rewards index page, goals page, redemption buttons - Maya, Raymond
+  * Backend: Goals schema, Rewards schema, routes, validations - Adrian, Carrie
+  * Frontend: Rewards index page, goals page, redemption buttons - Maya, Raymond
