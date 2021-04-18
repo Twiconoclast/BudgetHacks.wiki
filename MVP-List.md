@@ -1,4 +1,4 @@
-# MVP list
+# MVP List
  
 ## 1. Hosting on Heroku (4/19/2021)
 ## 2. New user creation and demo login (1 Day, 4/19/2021)
