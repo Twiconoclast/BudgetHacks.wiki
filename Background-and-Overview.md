@@ -8,5 +8,5 @@ To implement:
 * Budget creation
 * Transaction tracking
 * Charts to visualize progress
-* Goals/Rewards
+* Rewards
 
